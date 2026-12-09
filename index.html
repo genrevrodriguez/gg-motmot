@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff5f5">
+<title>For My Favorite Person ♡</title>
+<style>
+  :root{--rose:#d96b82;--deep:#7b3448;--ink:#49333a;--cream:#fff9f6;--pink:#fce8eb}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+  .hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:64px 22px;position:relative;overflow:hidden;
+    background:radial-gradient(circle at 15% 20%,#ffe4e9 0,transparent 28%),radial-gradient(circle at 85% 75%,#f9dce3 0,transparent 30%),linear-gradient(145deg,#fffaf7,#fff0f2)}
+  .hero:before,.hero:after{content:"♡";position:absolute;color:#e9a6b3;font-size:clamp(100px,20vw,240px);opacity:.18}
+  .hero:before{top:2%;left:4%;transform:rotate(-18deg)}.hero:after{right:4%;bottom:0;transform:rotate(18deg)}
+  .hero-inner{max-width:760px;position:relative;z-index:1}
+  .eyebrow{letter-spacing:.24em;text-transform:uppercase;font:600 11px Arial,sans-serif;color:var(--rose)}
+  h1{font-size:clamp(42px,8vw,82px);line-height:1.04;color:var(--deep);font-weight:normal;margin:20px 0}
+  .hero p{font-size:clamp(17px,2.5vw,21px);line-height:1.8;max-width:590px;margin:0 auto}
+  .heart{color:var(--rose);font-size:28px;margin:24px 0}
+  .button{display:inline-block;margin-top:28px;padding:13px 25px;border-radius:99px;background:var(--rose);color:white;text-decoration:none;font:600 12px Arial,sans-serif;letter-spacing:.08em;box-shadow:0 8px 24px #d96b8233}
+  section{padding:78px 22px}
+  .section-head{text-align:center;max-width:650px;margin:0 auto 38px}
+  h2{font-size:clamp(30px,5vw,46px);font-weight:normal;color:var(--deep);margin:10px 0}
+  .section-head p{font-size:16px;line-height:1.7;color:#806a70}
+  .gallery{max-width:1050px;margin:auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px}
+  .photo{position:relative;aspect-ratio:4/5;border-radius:13px;overflow:hidden;background:linear-gradient(145deg,#f9dfe4,#fff0ed);box-shadow:0 7px 22px #6e39400d}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+  .photo:hover img{transform:scale(1.04)}
+  .placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px;color:#a45d70}
+  .placeholder span{font-size:35px}.placeholder small{font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-top:10px}
+  .photo.has-image .placeholder{display:none}
+  .notes{background:#fff0f2}
+  .message-grid{max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .note{background:#fffaf8;border:1px solid #f6dfe3;border-radius:15px;padding:26px 22px;text-align:center;min-height:150px;display:grid;place-items:center}
+  .note p{font-size:19px;line-height:1.55;margin:0;color:#704454}
+  .note span{color:var(--rose);font-size:19px;margin-top:12px}
+  .letter{max-width:720px;margin:auto;text-align:center;padding:42px 30px;border:1px solid #f1d5db;border-radius:20px;background:#fffdfb;box-shadow:0 12px 40px #6e39400b}
+  .letter p{font-size:19px;line-height:1.9;margin:18px 0}
+  .signoff{color:var(--rose);font-style:italic;font-size:22px}
+  footer{text-align:center;padding:28px 15px 42px;color:#a17e87;font-size:13px}
+  @media(max-width:800px){.gallery{grid-template-columns:repeat(2,1fr)}.gallery .photo:last-child{grid-column:span 2;max-width:calc(50% - 8px);width:100%;justify-self:center}.message-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:480px){section{padding:60px 17px}.message-grid{grid-template-columns:1fr}.note{min-height:120px}.gallery{gap:10px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">A little something, just for you</div>
+    <h1>Happy 4th Monthsary,<br>Bebe Girlalou<span style="color:#d96b82">♡</span></h1>
+    <p>Another month of us, another month of choosing you. I made this little corner of the internet to remind you how much you mean to me.</p>
+    <div class="heart">— ♡ —</div>
+    <a class="button" href="#memories">OUR LITTLE MEMORIES</a>
+  </div>
+</header>
+
+<section id="memories">
+  <div class="section-head">
+    <div class="eyebrow">The moments I keep close</div>
+    <h2>Our little gallery</h2>
+    <p>Ten moments, ten reminders of how lucky I am to share this life with you.</p>
+  </div>
+  <div class="gallery" id="gallery">
+    <!-- Replace images/photo-01.jpg through photo-10.jpg with your own photos.
+         Keep the filenames, or update each src below to match your image names. -->
+    <div class="photo"><img src="images/photo-01.jpg" alt="Our memory 1" onerror="this.style.display='none'"><div class="placeholder"><span>♡</span><small>Memory 01</small></div></div>
+    <div class="photo"><img src="images/photo-02.jpg" alt="Our memory 2" onerror="this.style.display='none'"><div class="placeholder"><span>♡</span><small>Memory 02</small></div></div>
+    <div class="photo"><img src="images/photo-03.jpg" alt="Our memory 3" onerror="this.style.display='none'"><div class="placeholder"><span>♡</span><small>Memory 03</small></div></div>
+    <div class="photo"><img src="images/photo-04.jpg" alt="Our memory 4" onerror="this.style.display='none'"><div class="placeholder"><span>♡</span><small>Memory 04</small></div></div>
+    <div class="photo"><img src="images/photo-05.jpg" alt="Our memory 5" onerror="this.style.display='none'"><div class="placeholder"><span>♡</span><small>Memory 05</small></div></div>
+    <div class="photo"><img src="images/photo-06.jpg" alt="Our memory 6" onerror="this.style.display='none'"><div class="placeholder"><span>♡</span><small>Memory 06</small></div></div>
+    <div class="photo"><img src="images/photo-07.jpg" alt="Our memory 7" onerror="this.style.display='none'"><div class="placeholder"><span>♡</span><small>Memory 07</small></div></div>
+    <div class="photo"><img src="images/photo-08.jpg" alt="Our memory 8" onerror="this.style.display='none'"><div class="placeholder"><span>♡</span><small>Memory 08</small></div></div>
+    <div class="photo"><img src="images/photo-09.jpg" alt="Our memory 9" onerror="this.style.display='none'"><div class="placeholder"><span>♡</span><small>Memory 09</small></div></div>
+    <div class="photo"><img src="images/photo-10.jpg" alt="Our memory 10" onerror="this.style.display='none'"><div class="placeholder"><span>♡</span><small>Memory 10</small></div></div>
+  </div>
+</section>
+
+<section class="notes">
+  <div class="section-head">
+    <div class="eyebrow">A few things I hope you never forget</div>
+    <h2>Little reminders</h2>
+  </div>
+  <div class="message-grid">
+    <div class="note"><div><p>You make ordinary days feel special.</p><span>♡</span></div></div>
+    <div class="note"><div><p>I'm always happiest when it's you and me.</p><span>♡</span></div></div>
+    <div class="note"><div><p>Thank you for being my favorite person.</p><span>♡</span></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-head">
+    <div class="eyebrow">From my heart to yours</div>
+    <h2>One more thing...</h2>
+  </div>
+  <div class="letter">
+    <div class="heart">♡</div>
+    <p>Thank you for every laugh, every hug, every little moment, and for letting me be part of your world. I know we won't have perfect days all the time, but I promise to keep showing up, learning, and loving you through them. [sana naman last na yung huli natin pinagdaanan bebe q :(]</p>
+    <p>Here's to more dates, more adventures, more silly moments, and many more monthsaries together. I love doing life with you.</p>
+    <div class="signoff">Always yours, Genrev ♡</div>
+  </div>
+</section>
+<script>
+  document.querySelectorAll('.photo img').forEach(img => {
+    const markLoaded = () => {
+      if (img.naturalWidth > 0) img.parentElement.classList.add('has-image');
+    };
+    img.addEventListener('load', markLoaded);
+    markLoaded();
+  });
+</script>
+</body>
+</html>
